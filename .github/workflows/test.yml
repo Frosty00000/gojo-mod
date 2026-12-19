@@ -1,0 +1,14 @@
+name: Test Actions
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+   runs-on: ubuntu-latest
+   steps:
+      - name: Check workflow
+        run: echo "Actions works"
